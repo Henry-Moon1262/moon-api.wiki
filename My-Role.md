@@ -1,0 +1,2 @@
+The repertoire is restfulApi, and Postgresql is used and access is restricted to session processing when accessing the api.
+All the parts in charge were handled in general, and the queries were prepared and processed to chart the information of rdbms stored as a big query.
